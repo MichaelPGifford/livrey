@@ -1,0 +1,130 @@
+<html style="height:100%; width:100%;">
+
+<head>
+  	<link rel='stylesheet' type='text/css' href='tools/css/bootstrap.css'/>
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+  	<script type="text/javascript" src="http://malsup.github.com/chili-1.7.pack.js"></script>
+	<script type="text/javascript" src="http://malsup.github.com/jquery.cycle.all.js"></script>
+</head>
+
+<script type="text/javascript">
+ 
+</script>
+
+
+
+<body><br><br>
+<div  class="col-md-10 col-md-offset-1">
+<div class="panel panel-default">
+<div class="col-md-12" style ='border-bottom: 1px solid #ddd;'>
+	<div class="col-md-9">
+		<p class="lead">Build Your Garage</p>
+	</div>
+	<div style="margin-left:10px;padding:10px;" class='pull-right'>
+		<button class="lead text-center btn btn-primary btn-lg">Submit</button>
+	</div>
+	<div style="margin-left:10px;padding:10px;" class='pull-right'>
+		<button class="lead text-center btn btn-primary btn-lg">Start Over</button> 
+	</div>
+	
+
+</div>
+<div class="col-md-12"><br></div>
+<div style='margin-bottom:20px;' class="wrapper text-center">
+<div role="group" aria-label="...">
+	<button type="button" class="btn btn-default">Style</button>
+   <button type="button" class="btn btn-default">Collections</button>
+   <button type="button" class="btn btn-default">Model</button>
+   <button type="button" class="btn btn-default">Panels</button>
+   <button type="button" class="btn btn-default">Window Trim</button>
+	<button type="button" class="btn btn-default">Window Glass</button>
+	<button type="button" class="btn btn-default">Colors</button>
+	<button type="button" class="btn btn-default">Decorative Handles</button>
+	<button type="button" class="btn btn-default">Decorative Hinges</button>
+	<button type="button" class="btn btn-default">Opener</button>
+
+</div>
+
+</div>
+
+<div class="col-md-12"><br></div>
+<div class="col-md-3">
+	<div class="panel panel-default">
+		<p>Model:</p>
+		<p>Panels:</p>
+		<p>Window Trim:</p>
+		<p>Window Glass:</p>
+		<p>Handles:</p>
+		<p>Hinges:</p>
+		<p>Opener:</p>
+		<br><br><br><br><br><br><br><br><br>
+	</div>
+</div>
+<div class="col-md-6" id='image'><br>
+	<img width="100%" src="images/house.jpg">
+	
+</div>
+<div class='col-md-3'>
+	<div style='height:900px;' id="menu" class="panel panel-default col-md-12"> 
+<div id='up' style='text-align:center;'>
+				<br><span style='font-size: large;cursor:pointer;' class="glyphicon glyphicon-chevron-up"></span><br>
+	</div>
+	<div style='height:800px;overflow:hidden;' id="parent">
+	<div class="child"><br>
+		<img class="child" width="100%" src="images/raised-standard.png">
+		
+	</div><br>
+	<div class="child"><br>
+					<img class="child" width="100%" src="images/raised-arch.png">
+		
+	</div><br>
+	<div class="child"><br>
+		<img class="child" width="100%" src="images/raised-ranch.png">
+		
+	</div><br>
+
+	<div class="child"><br>
+		<img class="child" width="100%" src="images/woodland-carriage.png">
+		
+	</div><br>
+	</div>
+	<div style='text-align:center;margin-bottom:-200px;'>
+	<span style='font-size: large;cursor:pointer;' class="glyphicon glyphicon-chevron-down" id='down'></span>
+	</div>
+</div>
+</div>
+<div class="col-md-12"><br></div>
+<div class="col-md-12">
+<div id="menu" class="panel panel-default"> 
+	<div>
+		<p class="lead">Double (16'x7') Traditional Wood Collection - Flush Doors</p>
+		<p>
+			Flush panel wood garage doors offer modern simplicity. The smoothness of the flush panel design suits a variety of architectural styles, from traditional to modern. For a contemporary or minimalist look, the flush panel garage doors are an ideal fit.		
+		</p>
+	</div>
+	<div>
+	
+	</div>
+</div>
+</div>
+
+<script type='text/javascript'>
+$(document).ready(function(){
+
+    $(document).on("click", "#down",function(){
+		 var scrollval = $('.child').height();
+		 var currentscrollval = $('#parent').scrollTop();
+										        
+	 $('#parent').scrollTop(scrollval+currentscrollval);
+   });
+	 $(document).on("click", "#up",function(){
+	 	var scrollval =  $('.child').height();
+	 	var currentscrollval = parseInt($('#parent').scrollTop());
+																											         
+	 $('#parent').scrollTop(currentscrollval-scrollval);
+	 });
+	});
+</script>
+</div>
+</body>
+</html>

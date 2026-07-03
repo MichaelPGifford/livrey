@@ -1,0 +1,25 @@
+# Original production database dump (contains real user PII) — never commit.
+# A sanitized structure-only version is provided as schema.sql instead.
+db578030583.sql
+*.sql
+!schema.sql
+
+# Server logs and diagnostic scripts (IP addresses, FTP logs, scanners)
+logs/
+
+# Business-plan document (binary, may contain personal contact info)
+*.doc
+*.docx
+
+# Third-party dependencies (PayPal PHP SDK, etc.) — install separately
+vendor/
+
+# Scraped/uploaded store product photos (large + third-party imagery)
+product_images/
+webservice/uploads/
+webservice/uploadphotos/photos/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
